@@ -4,7 +4,7 @@
 
 - Company/Team's name: Fluffy Labs
 - Company/Team's GitHub: https://github.com/FluffyLabs
-- Company/Team's Polkadot address: `5fGrDWmFoaApnZXEw1Zg45zuCqpkbMS9YPzczeU9dHseUUu`
+- Company/Team's Polkadot address: `15fGrDWmFoaApnZXEw1Zg45zuCqpkbMS9YPzczeU9dHseUUu`
 - Programming language and language set: TypeScript / AssemblyScript (Set C)
 - Link/s to previous delivery/ies: -
 
