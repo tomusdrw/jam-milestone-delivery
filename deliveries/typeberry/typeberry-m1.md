@@ -4,6 +4,8 @@
 
 - Company/Team's name: Fluffy Labs
 - Company/Team's GitHub: https://github.com/FluffyLabs
+- Company/Team's Polkadot address: `14m3VwDPkCTKMbQzvR5Q4uLYHg2SgSWSFqaAbYynQ7Qb1jgb`
+- Company/Team's Kusama address: `14m3VwDPkCTKMbQzvR5Q4uLYHg2SgSWSFqaAbYynQ7Qb1jgb`
 - Programming language and language set: TypeScript / AssemblyScript (Set C)
 - Link/s to previous delivery/ies: -
 
@@ -60,7 +62,7 @@ To our best knowledge, the implementation also passes all available test vectors
 
 ## Additional Information
 
->Provide any relevant comments on the milestone submission that you would like to share with us.
+- Git history [by rules 14, 15 and 16](https://jam.web3.foundation/rules): https://assethub-kusama.subscan.io/account/EJxhMZtb2QJdJ5qnLegyqY7TQPpLgG9rNxXiBxmEkPAk4DH
 
 
 
